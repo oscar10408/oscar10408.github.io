@@ -15,12 +15,12 @@ author_profile: true
 </div>
 <p class="caption">Line status: each machine gets a pass-rate gauge, a clear status, and the reason behind every alert.</p>
 
-<div class="project-images project-images--half">
-<a href="https://github.com/oscar10408/screw-fastening-monitor" target="_blank">
-    <img src="../assets/images/sfm-bit-health.png" alt="Screw Bit Health" class="project-img">
+<div style="display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap; margin:1em 0;">
+<a href="https://github.com/oscar10408/screw-fastening-monitor" target="_blank" style="flex:7 1 420px;">
+    <img src="../assets/images/sfm-bit-health.png" alt="Screw Bit Health" class="project-img" style="width:100%; max-width:none; height:auto; max-height:none;">
 </a>
-<a href="https://github.com/oscar10408/screw-fastening-monitor" target="_blank">
-    <img src="../assets/images/sfm-heatmap.png" alt="NG Rate Heatmap" class="project-img">
+<a href="https://github.com/oscar10408/screw-fastening-monitor" target="_blank" style="flex:3 1 200px;">
+    <img src="../assets/images/sfm-heatmap.png" alt="NG Rate Heatmap" class="project-img" style="width:100%; max-width:none; height:auto; max-height:none;">
 </a>
 </div>
 <p class="caption">Left: each screwdriver's remaining life and replacement date, predicted from its own NG trend. Right: the hottest positions (S1-6, S1-7, S1-17, S1-18) all belong to the one driver the bit-health table flags as worn.</p>
