@@ -23,7 +23,7 @@ author_profile: true
     <img src="../assets/images/sfm-heatmap.png" alt="NG Rate Heatmap" class="project-img" style="width:100%; max-width:none; height:auto; max-height:none;">
 </a>
 </div>
-<p class="caption">Left: each screwdriver's remaining life and replacement date, predicted from its own NG trend.
+<p class="caption">Left: each screwdriver's remaining life and replacement date, predicted from its own NG trend.<br>
 Right: the hottest positions (S1-6, S1-7, S1-17, S1-18) all belong to the one driver the bit-health table flags as worn.</p>
 
 **Description**  
