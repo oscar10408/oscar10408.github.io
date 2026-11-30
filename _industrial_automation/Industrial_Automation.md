@@ -28,7 +28,6 @@ Right: the hottest positions (S1-6, S1-7, S1-17, S1-18) all belong to the one dr
 
 **Description**  
 A real-time dashboard, deployed on a production line, that turns raw logs from automated screw-fastening machines into line-wide pass rates, NG hot spots, and a wear prediction for every screwdriver bit, so engineers can replace bits before they cause defective boards.  
-The public repo runs entirely on synthetic data: one command generates realistic machine logs and launches the full system, so anyone can try it without factory access.
 
 - Shows every machine's fasten pass rate in real time, with a clear status (Normal / Watch / Engineering Check) and a plain-English reason for every alert  
 - Predicts each screwdriver bit's remaining life and replacement date from its smoothed NG trend against cumulative screws, with per-driver thresholds, a confidence score, and a short-term check for sudden bit failure, added after back-testing showed that bits often break without warning  
