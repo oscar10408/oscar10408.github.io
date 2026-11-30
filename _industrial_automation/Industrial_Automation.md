@@ -15,7 +15,7 @@ author_profile: true
 </div>
 <p class="caption">Line status: each machine gets a pass-rate gauge, a clear status, and the reason behind every alert.</p>
 
-<div style="display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap; margin:1em 0;">
+<div style="display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap; justify-content:center; margin:1em auto;">
 <a href="https://github.com/oscar10408/screw-fastening-monitor" target="_blank" style="flex:7 1 400px;">
     <img src="../assets/images/sfm-bit-health.png" alt="Screw Bit Health" class="project-img" style="width:100%; max-width:none; height:auto; max-height:none;">
 </a>
