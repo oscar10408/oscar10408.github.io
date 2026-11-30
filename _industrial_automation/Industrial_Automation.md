@@ -15,15 +15,15 @@ author_profile: true
 </div>
 <p class="caption">Line status: each machine gets a pass-rate gauge, a clear status, and the reason behind every alert.</p>
 
-<div class="project-images">
-    <img src="../assets/images/sfm-bit-health.png" alt="Screw bit health" class="project-img">
+<div class="project-images project-images--half">
+<a href="https://github.com/oscar10408/screw-fastening-monitor" target="_blank">
+    <img src="../assets/images/sfm-bit-health.png" alt="Screw Bit Health" class="project-img">
+</a>
+<a href="https://github.com/oscar10408/screw-fastening-monitor" target="_blank">
+    <img src="../assets/images/sfm-heatmap.png" alt="NG Rate Heatmap" class="project-img">
+</a>
 </div>
-<p class="caption">Bit health: each screwdriver's remaining life and replacement date, predicted from its own NG trend.</p>
-
-<div class="project-images">
-    <img src="../assets/images/sfm-heatmap.png" alt="NG heatmap" class="project-img">
-</div>
-<p class="caption">NG heatmap: the hottest positions (S1-6, S1-7, S1-17, S1-18) all belong to one screwdriver, the same one the bit-health table flags as worn.</p>
+<p class="caption">Left: each screwdriver's remaining life and replacement date, predicted from its own NG trend. Right: the hottest positions (S1-6, S1-7, S1-17, S1-18) all belong to the one driver the bit-health table flags as worn.</p>
 
 **Description**  
 A real-time dashboard, deployed on a production line, that turns raw logs from automated screw-fastening machines into line-wide pass rates, NG hot spots, and a wear prediction for every screwdriver bit, so engineers can replace bits before they cause defective boards.  
