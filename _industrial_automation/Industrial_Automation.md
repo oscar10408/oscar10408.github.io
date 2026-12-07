@@ -16,10 +16,10 @@ author_profile: true
 <p class="caption">Line status: a 3D view of the five stations with live pass rates, shift throughput against target, and the next screwdriver bits due for replacement.</p>
 
 <div style="display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap; justify-content:center; margin:1em auto;">
-<a href="https://github.com/oscar10408/screw-fastening-monitor" target="_blank" style="flex:7 1 280px;">
+<a href="https://github.com/oscar10408/screw-fastening-monitor" target="_blank" style="flex:7 1 250px;">
     <img src="../assets/images/sfm-screw-map.png" alt="Screw map inside a machine" class="project-img" style="width:100%; max-width:none; height:auto; max-height:none;">
 </a>
-<a href="https://github.com/oscar10408/screw-fastening-monitor" target="_blank" style="flex:3 1 200px;">
+<a href="https://github.com/oscar10408/screw-fastening-monitor" target="_blank" style="flex:3 1 250px;">
     <img src="../assets/images/sfm-ng-heatmap.png" alt="NG Rate Heatmap" class="project-img" style="width:100%; max-width:none; height:auto; max-height:none;">
 </a>
 </div>
