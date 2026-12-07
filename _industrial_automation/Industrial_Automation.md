@@ -5,34 +5,34 @@ permalink: /industrial-automation/
 author_profile: true
 ---
 
-## 📊 Screw Fastening Monitor: Real-Time Pass Rate & Bit-Life Prediction Dashboard
+## 📊 Screw Fastening Monitor: Smart-Factory Line Dashboard & Bit-Life Prediction
 🔗 [GitHub Repo](https://github.com/oscar10408/screw-fastening-monitor) &nbsp;&nbsp;🏭 Industry Project @ Foxconn (FII USA)
 
 <div class="project-images">
 <a href="https://github.com/oscar10408/screw-fastening-monitor" target="_blank">
-    <img src="../assets/images/sfm-line-status.png" alt="Line status" class="project-img">
+    <img src="../assets/images/sfm-line-view.png" alt="Line status" class="project-img">
 </a>
 </div>
-<p class="caption">Line status: each machine gets a pass-rate gauge, a clear status, and the reason behind every alert.</p>
+<p class="caption">Line status: a 3D view of the five stations with live pass rates, shift throughput against target, and the next screwdriver bits due for replacement.</p>
 
 <div style="display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap; justify-content:center; margin:1em auto;">
 <a href="https://github.com/oscar10408/screw-fastening-monitor" target="_blank" style="flex:7 1 400px;">
-    <img src="../assets/images/sfm-bit-health.png" alt="Screw Bit Health" class="project-img" style="width:100%; max-width:none; height:auto; max-height:none;">
+    <img src="../assets/images/sfm-screw-map.png" alt="Screw map inside a machine" class="project-img" style="width:100%; max-width:none; height:auto; max-height:none;">
 </a>
 <a href="https://github.com/oscar10408/screw-fastening-monitor" target="_blank" style="flex:3 1 190px;">
-    <img src="../assets/images/sfm-heatmap.png" alt="NG Rate Heatmap" class="project-img" style="width:100%; max-width:none; height:auto; max-height:none;">
+    <img src="../assets/images/sfm-ng-heatmap.png" alt="NG Rate Heatmap" class="project-img" style="width:100%; max-width:none; height:auto; max-height:none;">
 </a>
 </div>
-<p class="caption">Left: each screwdriver's remaining life and replacement date, predicted from its own NG trend.<br>
-Right: the hottest positions (S1-6, S1-7, S1-17, S1-18) all belong to the one driver the bit-health table flags as worn.</p>
+<p class="caption">Left: inside a machine, every screw position on the board is colored by its NG rate, with NG reasons and the hourly trend.<br>
+Right: the hottest positions (S1-5 to S1-8) are all tightened by Driver 4, the bit the dashboard flags as past its planned life.</p>
 
 **Description**  
-A real-time dashboard, deployed on a production line, that turns raw logs from automated screw-fastening machines into line-wide pass rates, NG hot spots, and a wear prediction for every screwdriver bit, so engineers can replace bits before they cause defective boards.  
+A real-time smart-factory dashboard, deployed on a production line, that turns raw logs from five screw-fastening machines (two screw gantries and three cobots) into a live line view, shift throughput, NG hot spots, and a wear prediction for every screwdriver bit, so engineers can replace bits before they cause defective boards.  
 
-- Shows every machine's fasten pass rate in real time, with a clear status (Normal / Watch / Engineering Check) and a plain-English reason for every alert  
-- Predicts each screwdriver bit's remaining life and replacement date from its smoothed NG trend against cumulative screws, with per-driver thresholds, a confidence score, and a short-term check for sudden bit failure, added after back-testing showed that bits often break without warning  
-- Pinpoints NG hot spots by screw position and hour, and adds torque by board and serial-number lookup across machines, so engineers can trace a defect to the exact position and driver  
-- Collects and cleans per-screw logs from multiple machine PCs (angle-only steps, rework re-hits, barcode read failures), and ships a one-command simulation mode so anyone can run the full system without factory access
+- Shows the whole line on one TV screen: each station's pass rate and status (Normal / Watch / Check / Act now), shift throughput against the UPH target, running time, and a plain-English reason for every alert  
+- Predicts each screwdriver bit's remaining life and replacement date from its smoothed NG trend against cumulative screws, with per-driver thresholds and a confidence score, plus planned-replacement and short-term failure checks added after back-testing showed that bits often fail without warning  
+- Pinpoints defects down to the single screw with a board map colored by NG rate, a position × hour heatmap, production events, and serial-number lookup across machines  
+- Collects and cleans per-screw logs from five machine PCs (positioning steps, cobot pre-run rounds, rework re-hits, barcode read failures), and ships a one-command simulation so anyone can run the full system without factory access
 
 ---
 
